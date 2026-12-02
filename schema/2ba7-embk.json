@@ -1,0 +1,31 @@
+{
+  "dataset_id": "2ba7-embk",
+  "dataset_variant": "RegisteredVehicleSubcategories",
+  "record": "RegisteredVehicleSubcategory",
+  "fields": [
+    {
+      "key": "kenteken",
+      "variant": "LicensePlate",
+      "property": "license_plate",
+      "cast": "string"
+    },
+    {
+      "key": "subcategorie_voertuig_volgnummer",
+      "variant": "SequenceNumber",
+      "property": "sequence_number",
+      "cast": "integer"
+    },
+    {
+      "key": "subcategorie_voertuig_europees",
+      "variant": "EuropeanSubcategory",
+      "property": "european_subcategory",
+      "cast": "string"
+    },
+    {
+      "key": "subcategorie_voertuig_europees_omschrijving",
+      "variant": "EuropeanSubcategoryDescription",
+      "property": "european_subcategory_description",
+      "cast": "string"
+    }
+  ]
+}

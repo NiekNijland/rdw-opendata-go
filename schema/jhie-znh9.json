@@ -1,0 +1,37 @@
+{
+  "dataset_id": "jhie-znh9",
+  "dataset_variant": "RegisteredVehicleBodyworkSpecifications",
+  "record": "RegisteredVehicleBodyworkSpecification",
+  "fields": [
+    {
+      "key": "kenteken",
+      "variant": "LicensePlate",
+      "property": "license_plate",
+      "cast": "string"
+    },
+    {
+      "key": "carrosserie_volgnummer",
+      "variant": "SequenceNumber",
+      "property": "sequence_number",
+      "cast": "string"
+    },
+    {
+      "key": "carrosserie_voertuig_nummer_code_volgnummer",
+      "variant": "BodyworkCodeSequenceNumber",
+      "property": "bodywork_code_sequence_number",
+      "cast": "string"
+    },
+    {
+      "key": "carrosseriecode",
+      "variant": "BodyworkCode",
+      "property": "bodywork_code",
+      "cast": "string"
+    },
+    {
+      "key": "carrosserie_voertuig_nummer_europese_omschrijving",
+      "variant": "EuropeanBodyworkCodeDescription",
+      "property": "european_bodywork_code_description",
+      "cast": "string"
+    }
+  ]
+}

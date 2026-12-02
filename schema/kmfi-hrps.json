@@ -1,0 +1,37 @@
+{
+  "dataset_id": "kmfi-hrps",
+  "dataset_variant": "RegisteredVehicleClasses",
+  "record": "RegisteredVehicleClass",
+  "fields": [
+    {
+      "key": "kenteken",
+      "variant": "LicensePlate",
+      "property": "license_plate",
+      "cast": "string"
+    },
+    {
+      "key": "carrosserie_volgnummer",
+      "variant": "BodyworkSequenceNumber",
+      "property": "bodywork_sequence_number",
+      "cast": "string"
+    },
+    {
+      "key": "carrosserie_klasse_volgnummer",
+      "variant": "ClassSequenceNumber",
+      "property": "class_sequence_number",
+      "cast": "string"
+    },
+    {
+      "key": "voertuigklasse",
+      "variant": "VehicleClass",
+      "property": "vehicle_class",
+      "cast": "string"
+    },
+    {
+      "key": "voertuigklasse_omschrijving",
+      "variant": "VehicleClassDescription",
+      "property": "vehicle_class_description",
+      "cast": "string"
+    }
+  ]
+}

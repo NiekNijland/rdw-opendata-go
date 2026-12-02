@@ -1,0 +1,31 @@
+{
+  "dataset_id": "vezc-m2t6",
+  "dataset_variant": "RegisteredVehicleBodyworks",
+  "record": "RegisteredVehicleBodywork",
+  "fields": [
+    {
+      "key": "kenteken",
+      "variant": "LicensePlate",
+      "property": "license_plate",
+      "cast": "string"
+    },
+    {
+      "key": "carrosserie_volgnummer",
+      "variant": "SequenceNumber",
+      "property": "sequence_number",
+      "cast": "string"
+    },
+    {
+      "key": "carrosserietype",
+      "variant": "BodyworkType",
+      "property": "bodywork_type",
+      "cast": "string"
+    },
+    {
+      "key": "type_carrosserie_europese_omschrijving",
+      "variant": "EuropeanBodyworkDescription",
+      "property": "european_bodywork_description",
+      "cast": "string"
+    }
+  ]
+}

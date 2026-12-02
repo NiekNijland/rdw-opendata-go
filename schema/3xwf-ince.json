@@ -1,0 +1,49 @@
+{
+  "dataset_id": "3xwf-ince",
+  "dataset_variant": "RegisteredVehicleTrackSets",
+  "record": "RegisteredVehicleTrackSet",
+  "fields": [
+    {
+      "key": "kenteken",
+      "variant": "LicensePlate",
+      "property": "license_plate",
+      "cast": "string"
+    },
+    {
+      "key": "rupsband_set_volgnr",
+      "variant": "SequenceNumber",
+      "property": "sequence_number",
+      "cast": "integer"
+    },
+    {
+      "key": "geremde_rupsband_indicator",
+      "variant": "IsBraked",
+      "property": "is_braked",
+      "cast": "boolean"
+    },
+    {
+      "key": "aangedreven_rupsband_indicator",
+      "variant": "IsDriven",
+      "property": "is_driven",
+      "cast": "boolean"
+    },
+    {
+      "key": "technisch_toelaatbaar_maximum",
+      "variant": "TechnicalMaximumMass",
+      "property": "technical_maximum_mass",
+      "cast": "integer"
+    },
+    {
+      "key": "technisch_toelaatbaar_maximum_1",
+      "variant": "TechnicalMaximumMassMinimum",
+      "property": "technical_maximum_mass_minimum",
+      "cast": "integer"
+    },
+    {
+      "key": "technisch_toelaatbaar_maximum_2",
+      "variant": "TechnicalMaximumMassMaximum",
+      "property": "technical_maximum_mass_maximum",
+      "cast": "integer"
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "dataset_id": "3huj-srit",
+  "dataset_variant": "RegisteredVehicleAxles",
+  "record": "RegisteredVehicleAxle",
+  "fields": [
+    {
+      "key": "kenteken",
+      "variant": "LicensePlate",
+      "property": "license_plate",
+      "cast": "string"
+    },
+    {
+      "key": "as_nummer",
+      "variant": "AxleNumber",
+      "property": "axle_number",
+      "cast": "integer"
+    },
+    {
+      "key": "aantal_assen",
+      "variant": "AxleCount",
+      "property": "axle_count",
+      "cast": "integer"
+    },
+    {
+      "key": "aangedreven_as",
+      "variant": "IsDriven",
+      "property": "is_driven",
+      "cast": "boolean"
+    },
+    {
+      "key": "hefas",
+      "variant": "IsLiftAxle",
+      "property": "is_lift_axle",
+      "cast": "boolean"
+    },
+    {
+      "key": "plaatscode_as",
+      "variant": "AxlePositionCode",
+      "property": "axle_position_code",
+      "cast": "string"
+    },
+    {
+      "key": "spoorbreedte",
+      "variant": "TrackWidth",
+      "property": "track_width",
+      "cast": "integer"
+    },
+    {
+      "key": "weggedrag_code",
+      "variant": "RoadHandlingCode",
+      "property": "road_handling_code",
+      "cast": "string"
+    },
+    {
+      "key": "wettelijk_toegestane_maximum_aslast",
+      "variant": "LegalMaximumAxleLoad",
+      "property": "legal_maximum_axle_load",
+      "cast": "integer"
+    },
+    {
+      "key": "technisch_toegestane_maximum_aslast",
+      "variant": "TechnicalMaximumAxleLoad",
+      "property": "technical_maximum_axle_load",
+      "cast": "integer"
+    },
+    {
+      "key": "geremde_as_indicator",
+      "variant": "IsBraked",
+      "property": "is_braked",
+      "cast": "boolean"
+    },
+    {
+      "key": "afstand_tot_volgende_as_voertuig",
+      "variant": "DistanceToNextAxle",
+      "property": "distance_to_next_axle",
+      "cast": "integer"
+    },
+    {
+      "key": "afstand_tot_volgende_as_voertuig_minimum",
+      "variant": "DistanceToNextAxleMinimum",
+      "property": "distance_to_next_axle_minimum",
+      "cast": "integer"
+    },
+    {
+      "key": "afstand_tot_volgende_as_voertuig_maximum",
+      "variant": "DistanceToNextAxleMaximum",
+      "property": "distance_to_next_axle_maximum",
+      "cast": "integer"
+    },
+    {
+      "key": "maximum_last_as_technisch_maximum",
+      "variant": "TechnicalMaximumAxleLoadUpper",
+      "property": "technical_maximum_axle_load_upper",
+      "cast": "integer"
+    },
+    {
+      "key": "maximum_last_as_technisch_minimum",
+      "variant": "TechnicalMaximumAxleLoadLower",
+      "property": "technical_maximum_axle_load_lower",
+      "cast": "integer"
+    }
+  ]
+}

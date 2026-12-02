@@ -1,0 +1,19 @@
+{
+  "dataset_id": "jqs4-4kvw",
+  "dataset_variant": "OdometerJudgementExplanations",
+  "record": "OdometerJudgementExplanation",
+  "fields": [
+    {
+      "key": "code_toelichting_tellerstandoordeel",
+      "variant": "OdometerJudgementCode",
+      "property": "odometer_judgement_code",
+      "cast": "string"
+    },
+    {
+      "key": "toelichting_tellerstandoordeel",
+      "variant": "OdometerJudgementDescription",
+      "property": "odometer_judgement_description",
+      "cast": "string"
+    }
+  ]
+}

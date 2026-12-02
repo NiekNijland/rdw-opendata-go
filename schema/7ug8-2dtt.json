@@ -1,0 +1,43 @@
+{
+  "dataset_id": "7ug8-2dtt",
+  "dataset_variant": "RegisteredVehicleSpecialFeatures",
+  "record": "RegisteredVehicleSpecialFeature",
+  "fields": [
+    {
+      "key": "kenteken",
+      "variant": "LicensePlate",
+      "property": "license_plate",
+      "cast": "string"
+    },
+    {
+      "key": "bijzonderheid_volgnummer",
+      "variant": "SequenceNumber",
+      "property": "sequence_number",
+      "cast": "integer"
+    },
+    {
+      "key": "bijzonderheid_code",
+      "variant": "SpecialFeatureCode",
+      "property": "special_feature_code",
+      "cast": "integer"
+    },
+    {
+      "key": "bijzonderheid_code_1",
+      "variant": "SpecialFeatureDescription",
+      "property": "special_feature_description",
+      "cast": "string"
+    },
+    {
+      "key": "bijzonderheid_variabele_tekst",
+      "variant": "VariableText",
+      "property": "variable_text",
+      "cast": "string"
+    },
+    {
+      "key": "bijzonderheid_eenheid",
+      "variant": "Unit",
+      "property": "unit",
+      "cast": "string"
+    }
+  ]
+}

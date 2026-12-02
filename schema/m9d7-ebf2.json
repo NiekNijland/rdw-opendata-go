@@ -1,0 +1,693 @@
+{
+  "dataset_id": "m9d7-ebf2",
+  "dataset_variant": "RegisteredVehicles",
+  "record": "RegisteredVehicle",
+  "fields": [
+    {
+      "key": "kenteken",
+      "variant": "LicensePlate",
+      "property": "license_plate",
+      "cast": "string"
+    },
+    {
+      "key": "voertuigsoort",
+      "variant": "VehicleType",
+      "property": "vehicle_type",
+      "cast": "string",
+      "vocabulary": {
+        "exhaustive": true,
+        "values": [
+          "Personenauto",
+          "Bedrijfsauto",
+          "Motorfiets",
+          "Bromfiets",
+          "Aanhangwagen"
+        ]
+      }
+    },
+    {
+      "key": "merk",
+      "variant": "Brand",
+      "property": "brand",
+      "cast": "string",
+      "vocabulary": {
+        "exhaustive": false,
+        "values": [
+          "VOLKSWAGEN",
+          "TOYOTA",
+          "OPEL",
+          "FORD",
+          "RENAULT",
+          "PEUGEOT",
+          "BMW",
+          "MERCEDES-BENZ",
+          "AUDI",
+          "KIA",
+          "HYUNDAI",
+          "FIAT",
+          "VOLVO",
+          "SKODA",
+          "SEAT",
+          "NISSAN",
+          "CITROEN",
+          "MAZDA",
+          "HONDA",
+          "MINI",
+          "TESLA"
+        ]
+      }
+    },
+    {
+      "key": "handelsbenaming",
+      "variant": "CommercialName",
+      "property": "commercial_name",
+      "cast": "string",
+      "vocabulary": {
+        "exhaustive": false,
+        "values": [
+          "POLO",
+          "GOLF",
+          "UP",
+          "PASSAT",
+          "TIGUAN",
+          "AYGO",
+          "YARIS",
+          "COROLLA",
+          "CORSA",
+          "ASTRA",
+          "CLIO",
+          "MEGANE",
+          "208",
+          "308",
+          "3",
+          "5",
+          "A1",
+          "A3",
+          "A4"
+        ]
+      }
+    },
+    {
+      "key": "vervaldatum_apk",
+      "variant": "ApkExpiryDateLegacy",
+      "property": "apk_expiry_date_legacy",
+      "cast": "excluded"
+    },
+    {
+      "key": "datum_tenaamstelling",
+      "variant": "RegistrationDateLegacy",
+      "property": "registration_date_legacy",
+      "cast": "excluded"
+    },
+    {
+      "key": "bruto_bpm",
+      "variant": "GrossBpm",
+      "property": "gross_bpm",
+      "cast": "decimal"
+    },
+    {
+      "key": "inrichting",
+      "variant": "Configuration",
+      "property": "configuration",
+      "cast": "string"
+    },
+    {
+      "key": "aantal_zitplaatsen",
+      "variant": "SeatCount",
+      "property": "seat_count",
+      "cast": "integer"
+    },
+    {
+      "key": "eerste_kleur",
+      "variant": "PrimaryColor",
+      "property": "primary_color",
+      "cast": "string",
+      "vocabulary": {
+        "exhaustive": true,
+        "values": [
+          "WIT",
+          "ZWART",
+          "GRIJS",
+          "BLAUW",
+          "ROOD",
+          "GROEN",
+          "GEEL",
+          "BRUIN",
+          "BEIGE",
+          "PAARS",
+          "ORANJE",
+          "ZILVER",
+          "GOUD",
+          "ROZE"
+        ]
+      }
+    },
+    {
+      "key": "tweede_kleur",
+      "variant": "SecondaryColor",
+      "property": "secondary_color",
+      "cast": "string",
+      "vocabulary": {
+        "exhaustive": true,
+        "values": [
+          "WIT",
+          "ZWART",
+          "GRIJS",
+          "BLAUW",
+          "ROOD",
+          "GROEN",
+          "GEEL",
+          "BRUIN",
+          "BEIGE",
+          "PAARS",
+          "ORANJE",
+          "ZILVER",
+          "GOUD",
+          "ROZE"
+        ]
+      }
+    },
+    {
+      "key": "aantal_cilinders",
+      "variant": "CylinderCount",
+      "property": "cylinder_count",
+      "cast": "integer"
+    },
+    {
+      "key": "cilinderinhoud",
+      "variant": "EngineDisplacement",
+      "property": "engine_displacement",
+      "cast": "integer"
+    },
+    {
+      "key": "massa_ledig_voertuig",
+      "variant": "EmptyMass",
+      "property": "empty_mass",
+      "cast": "integer"
+    },
+    {
+      "key": "toegestane_maximum_massa_voertuig",
+      "variant": "PermittedMaximumMass",
+      "property": "permitted_maximum_mass",
+      "cast": "integer"
+    },
+    {
+      "key": "massa_rijklaar",
+      "variant": "ReadyToDriveMass",
+      "property": "ready_to_drive_mass",
+      "cast": "integer"
+    },
+    {
+      "key": "maximum_massa_trekken_ongeremd",
+      "variant": "MaximumUnbrakedTowingMass",
+      "property": "maximum_unbraked_towing_mass",
+      "cast": "integer"
+    },
+    {
+      "key": "maximum_trekken_massa_geremd",
+      "variant": "MaximumBrakedTowingMass",
+      "property": "maximum_braked_towing_mass",
+      "cast": "integer"
+    },
+    {
+      "key": "datum_eerste_toelating",
+      "variant": "FirstAdmissionDateLegacy",
+      "property": "first_admission_date_legacy",
+      "cast": "excluded"
+    },
+    {
+      "key": "datum_eerste_tenaamstelling_in_nederland",
+      "variant": "FirstNetherlandsRegistrationDateLegacy",
+      "property": "first_netherlands_registration_date_legacy",
+      "cast": "excluded"
+    },
+    {
+      "key": "wacht_op_keuren",
+      "variant": "IsWaitingForInspection",
+      "property": "is_waiting_for_inspection",
+      "cast": "boolean"
+    },
+    {
+      "key": "catalogusprijs",
+      "variant": "CatalogPrice",
+      "property": "catalog_price",
+      "cast": "decimal"
+    },
+    {
+      "key": "wam_verzekerd",
+      "variant": "IsWamInsured",
+      "property": "is_wam_insured",
+      "cast": "boolean"
+    },
+    {
+      "key": "maximale_constructiesnelheid",
+      "variant": "MaximumDesignSpeed",
+      "property": "maximum_design_speed",
+      "cast": "integer"
+    },
+    {
+      "key": "laadvermogen",
+      "variant": "LoadCapacity",
+      "property": "load_capacity",
+      "cast": "integer"
+    },
+    {
+      "key": "oplegger_geremd",
+      "variant": "SemiTrailerBrakedMass",
+      "property": "semi_trailer_braked_mass",
+      "cast": "integer"
+    },
+    {
+      "key": "aanhangwagen_autonoom_geremd",
+      "variant": "TrailerAutonomousBrakedMass",
+      "property": "trailer_autonomous_braked_mass",
+      "cast": "integer"
+    },
+    {
+      "key": "aanhangwagen_middenas_geremd",
+      "variant": "TrailerCenterAxleBrakedMass",
+      "property": "trailer_center_axle_braked_mass",
+      "cast": "integer"
+    },
+    {
+      "key": "aantal_staanplaatsen",
+      "variant": "StandingPlaceCount",
+      "property": "standing_place_count",
+      "cast": "integer"
+    },
+    {
+      "key": "aantal_deuren",
+      "variant": "DoorCount",
+      "property": "door_count",
+      "cast": "integer"
+    },
+    {
+      "key": "aantal_wielen",
+      "variant": "WheelCount",
+      "property": "wheel_count",
+      "cast": "integer"
+    },
+    {
+      "key": "afstand_hart_koppeling_tot_achterzijde_voertuig",
+      "variant": "DistanceCouplingToRear",
+      "property": "distance_coupling_to_rear",
+      "cast": "integer"
+    },
+    {
+      "key": "afstand_voorzijde_voertuig_tot_hart_koppeling",
+      "variant": "DistanceFrontToCoupling",
+      "property": "distance_front_to_coupling",
+      "cast": "integer"
+    },
+    {
+      "key": "afwijkende_maximum_snelheid",
+      "variant": "AlternativeMaximumSpeed",
+      "property": "alternative_maximum_speed",
+      "cast": "integer"
+    },
+    {
+      "key": "lengte",
+      "variant": "Length",
+      "property": "length",
+      "cast": "integer"
+    },
+    {
+      "key": "breedte",
+      "variant": "Width",
+      "property": "width",
+      "cast": "integer"
+    },
+    {
+      "key": "europese_voertuigcategorie",
+      "variant": "EuropeanVehicleCategory",
+      "property": "european_vehicle_category",
+      "cast": "string"
+    },
+    {
+      "key": "europese_voertuigcategorie_toevoeging",
+      "variant": "EuropeanVehicleCategoryAddition",
+      "property": "european_vehicle_category_addition",
+      "cast": "string"
+    },
+    {
+      "key": "europese_uitvoeringcategorie_toevoeging",
+      "variant": "EuropeanVariantCategoryAddition",
+      "property": "european_variant_category_addition",
+      "cast": "string"
+    },
+    {
+      "key": "plaats_chassisnummer",
+      "variant": "ChassisNumberLocation",
+      "property": "chassis_number_location",
+      "cast": "string"
+    },
+    {
+      "key": "technische_max_massa_voertuig",
+      "variant": "TechnicalMaximumMass",
+      "property": "technical_maximum_mass",
+      "cast": "integer"
+    },
+    {
+      "key": "type",
+      "variant": "Type",
+      "property": "type",
+      "cast": "string"
+    },
+    {
+      "key": "type_gasinstallatie",
+      "variant": "GasInstallationType",
+      "property": "gas_installation_type",
+      "cast": "string"
+    },
+    {
+      "key": "typegoedkeuringsnummer",
+      "variant": "TypeApprovalNumber",
+      "property": "type_approval_number",
+      "cast": "string"
+    },
+    {
+      "key": "variant",
+      "variant": "Variant",
+      "property": "variant",
+      "cast": "string"
+    },
+    {
+      "key": "uitvoering",
+      "variant": "Execution",
+      "property": "execution",
+      "cast": "string"
+    },
+    {
+      "key": "volgnummer_wijziging_eu_typegoedkeuring",
+      "variant": "EuTypeApprovalChangeSequenceNumber",
+      "property": "eu_type_approval_change_sequence_number",
+      "cast": "integer"
+    },
+    {
+      "key": "vermogen_massarijklaar",
+      "variant": "PowerToReadyMassRatio",
+      "property": "power_to_ready_mass_ratio",
+      "cast": "decimal"
+    },
+    {
+      "key": "wielbasis",
+      "variant": "Wheelbase",
+      "property": "wheelbase",
+      "cast": "integer"
+    },
+    {
+      "key": "export_indicator",
+      "variant": "IsExportRegistration",
+      "property": "is_export_registration",
+      "cast": "boolean"
+    },
+    {
+      "key": "openstaande_terugroepactie_indicator",
+      "variant": "HasOpenRecall",
+      "property": "has_open_recall",
+      "cast": "boolean"
+    },
+    {
+      "key": "vervaldatum_tachograaf",
+      "variant": "TachographExpiryDateLegacy",
+      "property": "tachograph_expiry_date_legacy",
+      "cast": "excluded"
+    },
+    {
+      "key": "taxi_indicator",
+      "variant": "IsTaxi",
+      "property": "is_taxi",
+      "cast": "boolean"
+    },
+    {
+      "key": "maximum_massa_samenstelling",
+      "variant": "MaximumCombinationMass",
+      "property": "maximum_combination_mass",
+      "cast": "integer"
+    },
+    {
+      "key": "aantal_rolstoelplaatsen",
+      "variant": "WheelchairPlaceCount",
+      "property": "wheelchair_place_count",
+      "cast": "integer"
+    },
+    {
+      "key": "maximum_ondersteunende_snelheid",
+      "variant": "MaximumAssistiveSpeed",
+      "property": "maximum_assistive_speed",
+      "cast": "integer"
+    },
+    {
+      "key": "jaar_laatste_registratie_tellerstand",
+      "variant": "LastOdometerRegistrationYear",
+      "property": "last_odometer_registration_year",
+      "cast": "integer"
+    },
+    {
+      "key": "tellerstandoordeel",
+      "variant": "OdometerJudgement",
+      "property": "odometer_judgement",
+      "cast": "string"
+    },
+    {
+      "key": "code_toelichting_tellerstandoordeel",
+      "variant": "OdometerJudgementCode",
+      "property": "odometer_judgement_code",
+      "cast": "string"
+    },
+    {
+      "key": "tenaamstellen_mogelijk",
+      "variant": "CanBeTransferred",
+      "property": "can_be_transferred",
+      "cast": "boolean"
+    },
+    {
+      "key": "vervaldatum_apk_dt",
+      "variant": "ApkExpiryDate",
+      "property": "apk_expiry_date",
+      "cast": "calendar_date"
+    },
+    {
+      "key": "datum_tenaamstelling_dt",
+      "variant": "RegistrationDate",
+      "property": "registration_date",
+      "cast": "calendar_date"
+    },
+    {
+      "key": "datum_eerste_toelating_dt",
+      "variant": "FirstAdmissionDate",
+      "property": "first_admission_date",
+      "cast": "calendar_date"
+    },
+    {
+      "key": "datum_eerste_tenaamstelling_in_nederland_dt",
+      "variant": "FirstNetherlandsRegistrationDate",
+      "property": "first_netherlands_registration_date",
+      "cast": "calendar_date"
+    },
+    {
+      "key": "vervaldatum_tachograaf_dt",
+      "variant": "TachographExpiryDate",
+      "property": "tachograph_expiry_date",
+      "cast": "calendar_date"
+    },
+    {
+      "key": "maximum_last_onder_de_vooras_sen_tezamen_koppeling",
+      "variant": "MaximumFrontAxleLoad",
+      "property": "maximum_front_axle_load",
+      "cast": "integer"
+    },
+    {
+      "key": "type_remsysteem_voertuig_code",
+      "variant": "BrakeSystemTypeCode",
+      "property": "brake_system_type_code",
+      "cast": "string"
+    },
+    {
+      "key": "rupsonderstelconfiguratiecode",
+      "variant": "TrackChassisConfigurationCode",
+      "property": "track_chassis_configuration_code",
+      "cast": "string"
+    },
+    {
+      "key": "wielbasis_voertuig_minimum",
+      "variant": "WheelbaseMinimum",
+      "property": "wheelbase_minimum",
+      "cast": "integer"
+    },
+    {
+      "key": "wielbasis_voertuig_maximum",
+      "variant": "WheelbaseMaximum",
+      "property": "wheelbase_maximum",
+      "cast": "integer"
+    },
+    {
+      "key": "lengte_voertuig_minimum",
+      "variant": "LengthMinimum",
+      "property": "length_minimum",
+      "cast": "integer"
+    },
+    {
+      "key": "lengte_voertuig_maximum",
+      "variant": "LengthMaximum",
+      "property": "length_maximum",
+      "cast": "integer"
+    },
+    {
+      "key": "breedte_voertuig_minimum",
+      "variant": "WidthMinimum",
+      "property": "width_minimum",
+      "cast": "integer"
+    },
+    {
+      "key": "breedte_voertuig_maximum",
+      "variant": "WidthMaximum",
+      "property": "width_maximum",
+      "cast": "integer"
+    },
+    {
+      "key": "hoogte_voertuig",
+      "variant": "Height",
+      "property": "height",
+      "cast": "integer"
+    },
+    {
+      "key": "hoogte_voertuig_minimum",
+      "variant": "HeightMinimum",
+      "property": "height_minimum",
+      "cast": "integer"
+    },
+    {
+      "key": "hoogte_voertuig_maximum",
+      "variant": "HeightMaximum",
+      "property": "height_maximum",
+      "cast": "integer"
+    },
+    {
+      "key": "massa_bedrijfsklaar_minimaal",
+      "variant": "OperationalMassMinimum",
+      "property": "operational_mass_minimum",
+      "cast": "integer"
+    },
+    {
+      "key": "massa_bedrijfsklaar_maximaal",
+      "variant": "OperationalMassMaximum",
+      "property": "operational_mass_maximum",
+      "cast": "integer"
+    },
+    {
+      "key": "technisch_toelaatbaar_massa_koppelpunt",
+      "variant": "TechnicalCouplingPointMass",
+      "property": "technical_coupling_point_mass",
+      "cast": "integer"
+    },
+    {
+      "key": "maximum_massa_technisch_maximaal",
+      "variant": "TechnicalMaximumMassUpper",
+      "property": "technical_maximum_mass_upper",
+      "cast": "integer"
+    },
+    {
+      "key": "maximum_massa_technisch_minimaal",
+      "variant": "TechnicalMaximumMassLower",
+      "property": "technical_maximum_mass_lower",
+      "cast": "integer"
+    },
+    {
+      "key": "subcategorie_nederland",
+      "variant": "NetherlandsSubcategory",
+      "property": "netherlands_subcategory",
+      "cast": "string"
+    },
+    {
+      "key": "verticale_belasting_koppelpunt_getrokken_voertuig",
+      "variant": "CouplingPointVerticalLoadTrailer",
+      "property": "coupling_point_vertical_load_trailer",
+      "cast": "integer"
+    },
+    {
+      "key": "zuinigheidsclassificatie",
+      "variant": "EfficiencyClassification",
+      "property": "efficiency_classification",
+      "cast": "string"
+    },
+    {
+      "key": "registratie_datum_goedkeuring_afschrijvingsmoment_bpm",
+      "variant": "BpmDepreciationApprovalDateLegacy",
+      "property": "bpm_depreciation_approval_date_legacy",
+      "cast": "excluded"
+    },
+    {
+      "key": "registratie_datum_goedkeuring_afschrijvingsmoment_bpm_dt",
+      "variant": "BpmDepreciationApprovalDate",
+      "property": "bpm_depreciation_approval_date",
+      "cast": "calendar_date"
+    },
+    {
+      "key": "gem_lading_wrde",
+      "variant": "AverageLoadValue",
+      "property": "average_load_value",
+      "cast": "decimal"
+    },
+    {
+      "key": "aerodyn_voorz",
+      "variant": "AerodynamicEquipment",
+      "property": "aerodynamic_equipment",
+      "cast": "string"
+    },
+    {
+      "key": "massa_alt_aandr",
+      "variant": "AlternativeDriveAdditionalMass",
+      "property": "alternative_drive_additional_mass",
+      "cast": "integer"
+    },
+    {
+      "key": "verl_cab_ind",
+      "variant": "HasExtendedCab",
+      "property": "has_extended_cab",
+      "cast": "boolean"
+    },
+    {
+      "key": "aantal_passagiers_zitplaatsen_wettelijk",
+      "variant": "LegalPassengerSeatCount",
+      "property": "legal_passenger_seat_count",
+      "cast": "integer"
+    },
+    {
+      "key": "aanwijzingsnummer",
+      "variant": "DesignationNumber",
+      "property": "designation_number",
+      "cast": "string"
+    },
+    {
+      "key": "api_gekentekende_voertuigen_assen",
+      "variant": "AxlesApiUrl",
+      "property": "axles_api_url",
+      "cast": "excluded"
+    },
+    {
+      "key": "api_gekentekende_voertuigen_brandstof",
+      "variant": "FuelsApiUrl",
+      "property": "fuels_api_url",
+      "cast": "excluded"
+    },
+    {
+      "key": "api_gekentekende_voertuigen_carrosserie",
+      "variant": "BodyworksApiUrl",
+      "property": "bodyworks_api_url",
+      "cast": "excluded"
+    },
+    {
+      "key": "api_gekentekende_voertuigen_carrosserie_specifiek",
+      "variant": "BodyworkSpecificationsApiUrl",
+      "property": "bodywork_specifications_api_url",
+      "cast": "excluded"
+    },
+    {
+      "key": "api_gekentekende_voertuigen_voertuigklasse",
+      "variant": "VehicleClassesApiUrl",
+      "property": "vehicle_classes_api_url",
+      "cast": "excluded"
+    }
+  ]
+}

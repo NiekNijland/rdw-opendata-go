@@ -1,0 +1,223 @@
+{
+  "dataset_id": "8ys7-d773",
+  "dataset_variant": "RegisteredVehicleFuels",
+  "record": "RegisteredVehicleFuel",
+  "fields": [
+    {
+      "key": "kenteken",
+      "variant": "LicensePlate",
+      "property": "license_plate",
+      "cast": "string"
+    },
+    {
+      "key": "brandstof_volgnummer",
+      "variant": "SequenceNumber",
+      "property": "sequence_number",
+      "cast": "string"
+    },
+    {
+      "key": "brandstof_omschrijving",
+      "variant": "FuelDescription",
+      "property": "fuel_description",
+      "cast": "string"
+    },
+    {
+      "key": "brandstofverbruik_gecombineerd",
+      "variant": "FuelConsumptionCombined",
+      "property": "fuel_consumption_combined",
+      "cast": "decimal"
+    },
+    {
+      "key": "co2_uitstoot_gecombineerd",
+      "variant": "Co2EmissionsCombined",
+      "property": "co2_emissions_combined",
+      "cast": "decimal"
+    },
+    {
+      "key": "co2_uitstoot_gewogen",
+      "variant": "Co2EmissionsWeighted",
+      "property": "co2_emissions_weighted",
+      "cast": "decimal"
+    },
+    {
+      "key": "geluidsniveau_rijdend",
+      "variant": "NoiseLevelDriving",
+      "property": "noise_level_driving",
+      "cast": "decimal"
+    },
+    {
+      "key": "geluidsniveau_stationair",
+      "variant": "NoiseLevelStationary",
+      "property": "noise_level_stationary",
+      "cast": "decimal"
+    },
+    {
+      "key": "emissiecode_omschrijving",
+      "variant": "EmissionClass",
+      "property": "emission_class",
+      "cast": "string"
+    },
+    {
+      "key": "milieuklasse_eg_goedkeuring_licht",
+      "variant": "EnvironmentalClassLight",
+      "property": "environmental_class_light",
+      "cast": "string"
+    },
+    {
+      "key": "milieuklasse_eg_goedkeuring_zwaar",
+      "variant": "EnvironmentalClassHeavy",
+      "property": "environmental_class_heavy",
+      "cast": "string"
+    },
+    {
+      "key": "uitstoot_deeltjes_licht",
+      "variant": "ParticulateEmissionsLight",
+      "property": "particulate_emissions_light",
+      "cast": "decimal"
+    },
+    {
+      "key": "uitstoot_deeltjes_zwaar",
+      "variant": "ParticulateEmissionsHeavy",
+      "property": "particulate_emissions_heavy",
+      "cast": "decimal"
+    },
+    {
+      "key": "nettomaximumvermogen",
+      "variant": "NetMaximumPower",
+      "property": "net_maximum_power",
+      "cast": "decimal"
+    },
+    {
+      "key": "nominaal_continu_maximumvermogen",
+      "variant": "NominalContinuousMaximumPower",
+      "property": "nominal_continuous_maximum_power",
+      "cast": "decimal"
+    },
+    {
+      "key": "toerental_geluidsniveau",
+      "variant": "NoiseLevelRpm",
+      "property": "noise_level_rpm",
+      "cast": "decimal"
+    },
+    {
+      "key": "emis_deeltjes_type1_wltp",
+      "variant": "WltpParticulateEmissionsType1",
+      "property": "wltp_particulate_emissions_type1",
+      "cast": "decimal"
+    },
+    {
+      "key": "emissie_co2_gecombineerd_wltp",
+      "variant": "WltpCo2EmissionsCombined",
+      "property": "wltp_co2_emissions_combined",
+      "cast": "decimal"
+    },
+    {
+      "key": "emis_co2_gewogen_gecombineerd_wltp",
+      "variant": "WltpCo2EmissionsWeightedCombined",
+      "property": "wltp_co2_emissions_weighted_combined",
+      "cast": "decimal"
+    },
+    {
+      "key": "brandstof_verbruik_gecombineerd_wltp",
+      "variant": "WltpFuelConsumptionCombined",
+      "property": "wltp_fuel_consumption_combined",
+      "cast": "decimal"
+    },
+    {
+      "key": "brandstof_verbruik_gewogen_gecombineerd_wltp",
+      "variant": "WltpFuelConsumptionWeightedCombined",
+      "property": "wltp_fuel_consumption_weighted_combined",
+      "cast": "decimal"
+    },
+    {
+      "key": "elektrisch_verbruik_enkel_elektrisch_wltp",
+      "variant": "WltpElectricConsumptionElectricOnly",
+      "property": "wltp_electric_consumption_electric_only",
+      "cast": "decimal"
+    },
+    {
+      "key": "actie_radius_enkel_elektrisch_wltp",
+      "variant": "WltpRangeElectricOnly",
+      "property": "wltp_range_electric_only",
+      "cast": "decimal"
+    },
+    {
+      "key": "elektrisch_verbruik_extern_opladen_wltp",
+      "variant": "WltpElectricConsumptionExternalCharging",
+      "property": "wltp_electric_consumption_external_charging",
+      "cast": "decimal"
+    },
+    {
+      "key": "actie_radius_extern_opladen_wltp",
+      "variant": "WltpRangeExternalCharging",
+      "property": "wltp_range_external_charging",
+      "cast": "decimal"
+    },
+    {
+      "key": "max_vermogen_15_minuten",
+      "variant": "MaximumPower15Minutes",
+      "property": "maximum_power15_minutes",
+      "cast": "decimal"
+    },
+    {
+      "key": "netto_max_vermogen_elektrisch",
+      "variant": "NetMaximumPowerElectric",
+      "property": "net_maximum_power_electric",
+      "cast": "decimal"
+    },
+    {
+      "key": "klasse_hybride_elektrisch_voertuig",
+      "variant": "HybridElectricVehicleClass",
+      "property": "hybrid_electric_vehicle_class",
+      "cast": "string"
+    },
+    {
+      "key": "opgegeven_maximum_snelheid",
+      "variant": "DeclaredMaximumSpeed",
+      "property": "declared_maximum_speed",
+      "cast": "integer"
+    },
+    {
+      "key": "uitlaatemissieniveau",
+      "variant": "ExhaustEmissionLevel",
+      "property": "exhaust_emission_level",
+      "cast": "string"
+    },
+    {
+      "key": "co2_emissieklasse",
+      "variant": "Co2EmissionClass",
+      "property": "co2_emission_class",
+      "cast": "string"
+    },
+    {
+      "key": "brandstofverbruik_gewogen_gecombineerd",
+      "variant": "FuelConsumptionWeightedCombined",
+      "property": "fuel_consumption_weighted_combined",
+      "cast": "decimal"
+    },
+    {
+      "key": "elektriciteitsverbruik_gewogen_gecombineerd",
+      "variant": "ElectricityConsumptionWeightedCombined",
+      "property": "electricity_consumption_weighted_combined",
+      "cast": "decimal"
+    },
+    {
+      "key": "actieradius_extern_oplaadbaar",
+      "variant": "RangeExternalChargeable",
+      "property": "range_external_chargeable",
+      "cast": "decimal"
+    },
+    {
+      "key": "actieradius",
+      "variant": "Range",
+      "property": "range",
+      "cast": "decimal"
+    },
+    {
+      "key": "elektriciteitsverbruik_volledig_elektrisch",
+      "variant": "ElectricityConsumptionFullyElectric",
+      "property": "electricity_consumption_fully_electric",
+      "cast": "decimal"
+    }
+  ]
+}
