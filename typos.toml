@@ -1,0 +1,10 @@
+[default]
+extend-ignore-re = ["2ba7-embk"]
+
+[default.extend-words]
+# add domain words typos flags wrongly (other languages, brand names), one per line: word = "word"
+wheres = "wheres"
+GTI = "GTI"
+
+[files]
+extend-exclude = ["testdata/**", "schema/**", "*_gen.go", "go.sum"]
