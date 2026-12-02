@@ -1,0 +1,15 @@
+{
+  "kenteken": "6ZNS30",
+  "merk": "VOLKSWAGEN",
+  "handelsbenaming": "POLO",
+  "aantal_zitplaatsen": "5",
+  "massa_ledig_voertuig": "1050",
+  "catalogusprijs": "16890.50",
+  "wam_verzekerd": "Ja",
+  "tenaamstellen_mogelijk": "Ja",
+  "openstaande_terugroepactie_indicator": "Nee",
+  "datum_tenaamstelling_dt": "2022-09-30T00:00:00.000",
+  "vervaldatum_apk_dt": "2026-11-03T00:00:00.000",
+  "datum_tenaamstelling": "20220930",
+  "api_gekentekende_voertuigen_assen": "https://opendata.rdw.nl/.../assen"
+}
